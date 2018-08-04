@@ -1,13 +1,13 @@
 Projeto:
-* Dominó em C
+* Dominó em C.
 Equipe:
-* Gabriel Melo
-* Jander Silva
-* Jafe Ferreira
-* Miguel Falcão
-* Riccardo Cafagna
+* Gabriel Melo.
+* Jander Silva.
+* Jafe Ferreira.
+* Miguel Falcão.
+* Riccardo Cafagna.
 Orientador:
-* Márcio Soussa
+* Márcio Soussa.
 Disciplina:
-* Estrutura de Dados I
+* Estrutura de Dados I.
 
