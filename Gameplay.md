@@ -18,4 +18,9 @@ Essa função faz com que passe o turno do jogador atual.
 
 # __Game_init__
 
-Essa função gera o baralho já embaralhado e distribui para os jogadores retornando 1 quando conseguindo.
+Essa função gera o baralho já embaralhado e distribui para os jogadores retornando 1 quando conseguindo.durante o codigo foi utilizado o comando do srand para gerar números aleatórios de 0 a 6 através do comando mostrado abaixo:
+exemplo
+
+x = rand() % 7;
+  
+Além disso,os números gerados foram colocados através de um while que tinha como limite o tamanho máximo da pilha que é 28 por ser o numero de peças do domino em um pilha através do comando de push, que é colocar um item dentro da pilha.
