@@ -8,7 +8,6 @@
 switch (variável ou valor) {
 
 case valor1:
-
           // código 1
 
  break;
@@ -20,7 +19,6 @@ case valor1:
 
  default:
            // código 3
-
            break;
 
 }
