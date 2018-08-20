@@ -5,17 +5,17 @@
   A interface foi criada utilizando a função "Switch/Case", tal função permite que através de um valor/informação dada pelo usuário e armazenada em uma variável, seja possível definir ramos de ações.
 
 ### Exemplo:
-```switch (variável ou valor) {
-case valor1:
-         // código 1
-break;
-case valor2:
-         // código 2
-break;
-default:
-          // código 3
-          break;
-}```
+`switch (variável ou valor) {`
+`case valor1:`
+         `// código 1`
+`break;`
+`case valor2:`
+         `// código 2`
+`break;`
+`default:`
+          `// código 3`
+          `break;`
+`}`
 
 ## ASCII Art:
 
