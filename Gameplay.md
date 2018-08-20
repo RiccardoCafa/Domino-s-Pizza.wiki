@@ -1,6 +1,6 @@
 # __Checkwin__
 
-Essa função tem como objetivo verificar qual dos jogadores ganhou retornando -1, 0, 1, 2, 3.
+Essa função tem como objetivo verificar qual dos jogadores ganhou retornando 0, 1, 2, 3.
  
 * 0 ninguém ganhou
 * 1 jogador um ganhou
