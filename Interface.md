@@ -23,9 +23,6 @@ case valor1:
 
 }
 
-             
-}
-
 ## ASCII Art:
 
 Para fazer as palavras personalizadas no prompt de comando foi utilizado uma técnica visual chamada ASCII Art. Utilizamos o site "Text to ASCII Art Generator".
