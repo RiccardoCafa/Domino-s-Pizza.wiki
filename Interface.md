@@ -39,16 +39,28 @@ printf("(____/'`\___/'(_) (_) (_)(_)(_) (_)`\___/'   (____/   (_)    (_)(____)(_
 
 
 switch (variável ou valor) {
+
 case valor1:
+
+
           // código 1
+
  break;
+
  case valor2:
+
           // código 2
+
  break;
+
  default:
+
            // código 3
+
            break;
+
 }
+
                                                                                    
                                                                                    
 
