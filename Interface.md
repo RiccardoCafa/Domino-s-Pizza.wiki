@@ -1,6 +1,6 @@
 # Interface do Dominó (menu):
 
-## Lógica do algoritmo
+## Lógica do algoritmo:
 
   A interface foi criada utilizando a função "Switch/Case", tal função permite que através de um valor/informação dada pelo usuário e armazenada em uma variável, seja possível definir ramos de ações.
 
