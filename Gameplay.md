@@ -15,7 +15,7 @@ e se a mao dos jogadores esta vazia,
 
 `(empty_piece(p1) == 1)`
 
-e caso nenhum deles possa jogar as peças deles sao somadas e a que possuir o menor valor ganhar.
+e caso nenhum deles possa jogar as peças, são somadas e a que possuir o menor valor ganhar.
 
 `player_pecas_soma(p1) < player_pecas_soma(p2)`
 
