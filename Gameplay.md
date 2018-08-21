@@ -7,7 +7,7 @@ Essa função tem como objetivo verificar qual dos jogadores ganhou retornando 0
 * 2 jogador dois ganhou
 * 3 houve um empate
 
-E nesse codigo utiliza funções como a search_Piece(),empty_piece(),player_pecas_soma(), que por causa delas essa função e capaz de verificar se o jogador pode jogar ainda possui peca para ser coloca como no exemplo:
+E nesse código utiliza funções como a search_Piece(),empty_piece(),player_pecas_soma(), que por causa delas essa função é capaz de verificar se o jogador ainda possui peça para ser coloca, como no exemplo:
 
 `if(search_Piece(p1, jogo->ini->v_L, jogo->ini->v_R) != 0)`
 
