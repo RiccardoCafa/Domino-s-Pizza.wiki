@@ -15,13 +15,14 @@ e se a mao dos jogadores esta vazia,
 
 (empty_piece(p1) == 1)
 
-e caso nenhum deles possa jogar as peças deles sao somadas e a que possuir o menor valor ganhar
+e caso nenhum deles possa jogar as peças deles sao somadas e a que possuir o menor valor ganhar.
 
 player_pecas_soma(p1) < player_pecas_soma(p2)
 
 # __firstPlay__
 
 Essa função verifica qual dos jogadores ira iniciar a partida vendo qual deles possui a maior ''buxa'' e retornando 1 para se ele conseguiu e 0 caso não tenha conseguido, caso tenha retornado 0 significa que ocorreu algum erro.
+nesta função foram utilizados um for junto a um auxiliar para percorrer as peças dos jogadores,também foram utilizados as funções de remove_by_value_piece() e insere_lista_no_inicio().
 
 # __passTurn__
 
