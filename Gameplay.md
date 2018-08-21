@@ -36,4 +36,4 @@ Essa função gera o baralho já embaralhado e distribui para os jogadores retor
 
 `x = rand() % 7;`
   
-Além disso,os números gerados foram colocados através de um while que tinha como limite o tamanho máximo da pilha que é 28 por ser o número de peças do domino em um pilha através do comando de push(), que é colocar um item dentro da pilha.Após criar o baralho e dado aos jogadores 7 peças através do comando de pop(),retira um item da pilha.
+Além disso,os números gerados foram colocados através de um while que tinha como limite o tamanho máximo da pilha que é 28 por ser o número de peças do domino em um pilha através do comando de push(), que é colocar um item dentro da pilha. Após criar o baralho é dado aos jogadores 7 peças através do comando de pop(),retira um item da pilha.
