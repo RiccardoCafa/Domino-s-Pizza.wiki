@@ -9,15 +9,15 @@ Essa função tem como objetivo verificar qual dos jogadores ganhou retornando 0
 
 E nesse codigo utiliza funções como a search_Piece(),empty_piece(),player_pecas_soma(), que por causa delas essa função e capaz de verificar se o jogador pode jogar ainda possui peca para ser coloca como no exemplo:
 
-if(search_Piece(p1, jogo->ini->v_L, jogo->ini->v_R) != 0)
+`if(search_Piece(p1, jogo->ini->v_L, jogo->ini->v_R) != 0)`
 
 e se a mao dos jogadores esta vazia,
 
-(empty_piece(p1) == 1)
+`(empty_piece(p1) == 1)`
 
 e caso nenhum deles possa jogar as peças deles sao somadas e a que possuir o menor valor ganhar.
 
-player_pecas_soma(p1) < player_pecas_soma(p2)
+`player_pecas_soma(p1) < player_pecas_soma(p2)`
 
 # __firstPlay__
 
@@ -34,6 +34,6 @@ Essa função gera o baralho já embaralhado e distribui para os jogadores retor
 
 exemplo
 
-x = rand() % 7;
+`x = rand() % 7;`
   
 Além disso,os números gerados foram colocados através de um while que tinha como limite o tamanho máximo da pilha que é 28 por ser o numero de peças do domino em um pilha através do comando de push, que é colocar um item dentro da pilha.
