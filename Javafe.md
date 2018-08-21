@@ -14,7 +14,7 @@
 * Verificar a quantidade de peças do jogador;
 * Soma as peças do jogador 
 
-## Importância de cada um delas 
+## Importância de cada uma delas 
    
    Com essas funções podemos aplicar o conceito do domino, ou seja,fazer a distribuição de peças e fazer as jogadas até que tenha baixado todas suas peças ou fechar o jogo. Caso o jogo seja fechado a função que consistem em somar as peças do jogador(player_pecas_soma) verifica qual ganho tendo o menor numero de pontos.
 
