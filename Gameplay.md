@@ -27,14 +27,13 @@ Nesta função foram utilizados um for junto a uma lista auxiliar para percorrer
 
 # __passTurn__
 
-Essa função faz com que passe o turno do jogador atual,utilizando a variável turno para ver em qual turno esta.
+Essa função faz com que passe o turno do jogador atual,utilizando a variável turno por referencia para ver em qual turno esta.
 
 # __Game_init__
 
-Essa função gera o baralho já embaralhado e distribui para os jogadores retornando 1 quando conseguindo.durante o código foi utilizado o comando do srand para gerar números aleatórios de 0 a 6 através do comando mostrado abaixo:
+Essa função gera o baralho já embaralhado e distribui para os jogadores retornando 1 quando conseguindo. Durante o código foi utilizado o comando do srand() para gerar números aleatórios de 0 a 6 através do comando mostrado abaixo:
 
-exemplo
 
 `x = rand() % 7;`
   
-Além disso,os números gerados foram colocados através de um while que tinha como limite o tamanho máximo da pilha que é 28 por ser o numero de peças do domino em um pilha através do comando de push, que é colocar um item dentro da pilha.
+Além disso,os números gerados foram colocados através de um while que tinha como limite o tamanho máximo da pilha que é 28 por ser o número de peças do domino em um pilha através do comando de push(), que é colocar um item dentro da pilha.Após criar o baralho e dado aos jogadores 7 peças através do comando de pop(),retira um item da pilha.
