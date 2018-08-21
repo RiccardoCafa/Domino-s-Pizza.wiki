@@ -3,16 +3,16 @@
 
    Foi criado uma biblioteca com cada ação que o jogador pode fazer. Definindo os lados (left e right) que pode jogar e fazendo as funções:
 
-          * Inicializar a mão do jogador;
-          * Liberar espaço para colocar as peças do jogador;
-          * Verificar se a mão do jogador esta vazia;
-          * Quantidade de peças na mão do jogador;
-          * Identificar qual peça o jogador quer colocar na mesa;
-          * Procura pela peça;
-          * Remover a peça da mão do jogador; 
-          * Inserir peça na mesa; 
-          * Verificar a quantidade de peças do jogador;
-          * Soma as peças do jogador 
+* Inicializar a mão do jogador;
+* Liberar espaço para colocar as peças do jogador;
+* Verificar se a mão do jogador esta vazia;
+* Quantidade de peças na mão do jogador;
+* Identificar qual peça o jogador quer colocar na mesa;
+* Procura pela peça;
+* Remover a peça da mão do jogador; 
+* Inserir peça na mesa; 
+* Verificar a quantidade de peças do jogador;
+* Soma as peças do jogador 
 
 ## Importância de cada um delas 
    
