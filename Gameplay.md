@@ -21,7 +21,8 @@ e caso nenhum deles possa jogar as peças, são somadas e a que possuir o menor 
 
 # __firstPlay__
 
-Essa função verifica qual dos jogadores ira iniciar a partida vendo qual deles possui a maior ''buxa'' e retornando 1 para se ele conseguiu e 0 caso não tenha conseguido, caso tenha retornado 0 significa que ocorreu algum erro.
+Essa função verifica qual dos jogadores irá iniciar a partida vendo qual deles possui a maior ''buxa'' e retornando 1 se ele conseguiu e 0 caso contrario, caso tenha retornado 0 significa que ocorreu algum erro.
+
 nesta função foram utilizados um for junto a um auxiliar para percorrer as peças dos jogadores,também foram utilizados as funções de remove_by_value_piece() e insere_lista_no_inicio().
 
 # __passTurn__
